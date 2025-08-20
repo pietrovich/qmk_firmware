@@ -120,3 +120,5 @@ compile_commands.json
 via*.json
 /keyboards/**/keymaps/via/*
 /keyboards/**/keymaps/vial/*
+
+/keyboards/converter/rp2040_pro_micro_usb
